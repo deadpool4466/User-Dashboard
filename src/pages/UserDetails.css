@@ -1,0 +1,37 @@
+.user-details {
+  padding: 2rem;
+  background-color: #1f1f2e;
+  color: #e0e0e0;
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+}
+
+.back-link {
+  color: #7f5af0;
+  text-decoration: underline;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.back-link:hover {
+  color: #6246ea;
+}
+
+.user-name {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #7f5af0;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.user-details p {
+  margin: 0.5rem 0;
+  color: #ccc;
+}
+
+.user-not-found {
+  color: #f87171; /* Soft red for not found */
+  font-weight: 600;
+  padding: 2rem;
+}
